@@ -1,0 +1,9 @@
+await transporter.sendMail({
+
+  to:parentEmail,
+
+  subject:"Attendance Alert",
+
+  text:"Your child attendance is below 75%"
+
+});
